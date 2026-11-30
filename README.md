@@ -239,7 +239,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/interco
 
 | Alternative | Health | Stars | Database | Min RAM | ARM64 / Pi | One-click |
 |---|---|---|---|---|---|---|
-| [Plane](https://github.com/makeplane/plane) | 99 | 63k | PostgreSQL | 4096 MB | Yes | Yes |
+| [Plane](https://github.com/makeplane/plane) | 99 | 64k | PostgreSQL | 4096 MB | Yes | Yes |
 | [OpenProject](https://github.com/opf/openproject) | 96 | 18k | PostgreSQL | 4096 MB | Yes | Yes |
 | [Redmine](https://github.com/redmine/redmine) | 73 | 6.1k | PostgreSQL | about 1024 MB | Yes | Yes |
 | [Taiga](https://github.com/taigaio/taiga) | 27 | 579 | PostgreSQL | about 1024 MB | No | Yes |
