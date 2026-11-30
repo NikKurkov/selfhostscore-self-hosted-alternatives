@@ -101,7 +101,6 @@
       "RepoCloud": "https://repocloud.io/details/Dokku/"
     },
     "dolibarr": {
-      "Railway": "https://railway.com/deploy/dolibarr",
       "RepoCloud": "https://repocloud.io/details/Dolibarr/"
     },
     "duplicati": {
@@ -424,5 +423,14 @@
       "Railway": "https://railway.com/deploy/zulip",
       "RepoCloud": "https://repocloud.io/details/Zulip/"
     }
-  }
+  },
+  "_removed": [
+    {
+      "slug": "dolibarr",
+      "platform": "Railway",
+      "url": "https://railway.com/deploy/dolibarr",
+      "reason": "HTTP 404",
+      "date": "2026-11-30"
+    }
+  ]
 }
