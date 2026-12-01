@@ -2,7 +2,7 @@
 
 Open-source, self-hostable alternatives to popular SaaS, each with a **Self-Host Health Score** (live GitHub activity, releases, stars and forks) and a **deploy footprint** with sources and a confidence level (minimum RAM, database, ARM64 and Raspberry Pi support, one-click deploy).
 
-Interactive site: https://selfhostscore.com. Dataset: https://selfhostscore.com/api/tools.json. Methodology: https://selfhostscore.com/methodology/. Updated 2026-11-30.
+Interactive site: https://selfhostscore.com. Dataset: https://selfhostscore.com/api/tools.json. Methodology: https://selfhostscore.com/methodology/. Updated 2026-12-01.
 
 ## Airtable alternatives
 
@@ -149,7 +149,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/zendesk
 
 | Alternative | Health | Stars | Database | Min RAM | ARM64 / Pi | One-click |
 |---|---|---|---|---|---|---|
-| [Umami](https://github.com/umami-software/umami) | 100 | 40k | PostgreSQL | about 512 MB | Yes | Yes |
+| [Umami](https://github.com/umami-software/umami) | 100 | 41k | PostgreSQL | about 512 MB | Yes | Yes |
 | [PostHog](https://github.com/PostHog/posthog) | 98 | 41k | PostgreSQL + ClickHouse | 4096 MB | Yes | Yes |
 | [Plausible](https://github.com/plausible/analytics) | 96 | 30k | PostgreSQL + ClickHouse | 2048 MB | Yes | Yes |
 
@@ -310,7 +310,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/salesfo
 | Alternative | Health | Stars | Database | Min RAM | ARM64 / Pi | One-click |
 |---|---|---|---|---|---|---|
 | [Infisical](https://github.com/Infisical/infisical) | 97 | 31k | PostgreSQL | 4096 MB | Yes | Yes |
-| [OpenBao](https://github.com/openbao/openbao) | 92 | 9.3k | none / embedded | about 256 MB | Yes | Yes |
+| [OpenBao](https://github.com/openbao/openbao) | 92 | 9.4k | none / embedded | about 256 MB | Yes | Yes |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/doppler/
 
@@ -339,7 +339,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/statusp
 | Alternative | Health | Stars | Database | Min RAM | ARM64 / Pi | One-click |
 |---|---|---|---|---|---|---|
 | [Immich](https://github.com/immich-app/immich) | 100 | 121k | PostgreSQL | 6144 MB | Yes | Yes |
-| [PhotoPrism](https://github.com/photoprism/photoprism) | 98 | 40k | MariaDB | 4096 MB | Yes | Yes |
+| [PhotoPrism](https://github.com/photoprism/photoprism) | 98 | 41k | MariaDB | 4096 MB | Yes | Yes |
 | [LibrePhotos](https://github.com/LibrePhotos/librephotos) | 91 | 8.2k | PostgreSQL | about 4096 MB | Yes | Yes |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/google-photos/
@@ -370,7 +370,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/pocket/
 |---|---|---|---|---|---|---|
 | [Pi-hole](https://github.com/pi-hole/pi-hole) | 98 | 62k | none / embedded | 512 MB | Yes | No |
 | [AdGuard Home](https://github.com/AdguardTeam/AdGuardHome) | 97 | 39k | none / embedded | about 256 MB | Yes | No |
-| [Technitium DNS](https://github.com/TechnitiumSoftware/DnsServer) | 92 | 10k | none / embedded | about 512 MB | Yes | No |
+| [Technitium DNS](https://github.com/TechnitiumSoftware/DnsServer) | 92 | 11k | none / embedded | about 512 MB | Yes | No |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/nextdns/
 
