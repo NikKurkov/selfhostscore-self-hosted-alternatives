@@ -2,7 +2,7 @@
 
 Open-source, self-hostable alternatives to popular SaaS, each with a **Self-Host Health Score** (live GitHub activity, releases, stars and forks) and a **deploy footprint** with sources and a confidence level (minimum RAM, database, ARM64 and Raspberry Pi support, one-click deploy).
 
-Interactive site: https://selfhostscore.com. Dataset: https://selfhostscore.com/api/tools.json. Methodology: https://selfhostscore.com/methodology/. Updated 2026-12-03.
+Interactive site: https://selfhostscore.com. Dataset: https://selfhostscore.com/api/tools.json. Methodology: https://selfhostscore.com/methodology/. Updated 2026-12-04.
 
 ## Airtable alternatives
 
@@ -22,7 +22,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/airtabl
 | [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | 99 | 80k | PostgreSQL | about 2048 MB | Yes | Yes |
 | [AFFiNE](https://github.com/toeverything/AFFiNE) | 98 | 82k | PostgreSQL | 2048 MB | Yes | Yes |
 | [Outline](https://github.com/outline/outline) | 98 | 41k | PostgreSQL | 512 MB | Yes | Yes |
-| [Docmost](https://github.com/docmost/docmost) | 95 | 22k | PostgreSQL | about 1024 MB | Yes | Yes |
+| [Docmost](https://github.com/docmost/docmost) | 95 | 23k | PostgreSQL | about 1024 MB | Yes | Yes |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/notion/
 
@@ -62,7 +62,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/calendl
 |---|---|---|---|---|---|---|
 | [WeKan](https://github.com/wekan/wekan) | 96 | 21k | MongoDB | 1024 MB | Yes | Yes |
 | [Planka](https://github.com/plankanban/planka) | 94 | 13k | PostgreSQL | 512 MB | Yes | Yes |
-| [Kanboard](https://github.com/kanboard/kanboard) | 93 | 10.0k | PostgreSQL | 256 MB | Yes | Yes |
+| [Kanboard](https://github.com/kanboard/kanboard) | 93 | 10k | PostgreSQL | 256 MB | Yes | Yes |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/trello/
 
@@ -380,7 +380,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/nextdns
 |---|---|---|---|---|---|---|
 | [Restic](https://github.com/restic/restic) | 96 | 38k | none / embedded | about 1024 MB | Yes | No |
 | [Duplicati](https://github.com/duplicati/duplicati) | 93 | 15k | SQLite | about 256 MB | Yes | Yes |
-| [Kopia](https://github.com/kopia/kopia) | 89 | 15k | none / embedded | about 256 MB | Yes | Yes |
+| [Kopia](https://github.com/kopia/kopia) | 88 | 15k | none / embedded | about 256 MB | Yes | Yes |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/backblaze/
 
