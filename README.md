@@ -33,7 +33,7 @@ Open your project's page on the site (`https://selfhostscore.com/self-host/<slug
 
 Data (`data/seed.json`, `data/tools.json`, the tables in this README and `awesome.md`): [CC BY 4.0](DATA-LICENSE.md), free to use, remix and republish with a link to <https://selfhostscore.com>. Code: [MIT](LICENSE).
 
-_Data updated 2026-12-06. The tables below are generated: edit [data/seed.json](data/seed.json), not this file._
+_Data updated 2026-12-07. The tables below are generated: edit [data/seed.json](data/seed.json), not this file._
 
 ## Airtable alternatives
 
@@ -42,7 +42,7 @@ _Data updated 2026-12-06. The tables below are generated: edit [data/seed.json](
 | [NocoDB](https://github.com/nocodb/nocodb) | 99 | 66k | PostgreSQL | about 2048 MB | Yes | Yes |
 | [Teable](https://github.com/teableio/teable) | 95 | 22k | PostgreSQL | 4096 MB | Yes | Yes |
 | [Grist](https://github.com/gristlabs/grist-core) | 93 | 12k | none / embedded | 200 MB | Yes | Yes |
-| [Baserow](https://github.com/baserow/baserow) | 91 | 6.4k | PostgreSQL | 2048 MB | Yes | Yes |
+| [Baserow](https://github.com/baserow/baserow) | 91 | 6.5k | PostgreSQL | 2048 MB | Yes | Yes |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/airtable/
 
@@ -171,8 +171,8 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/datadog
 | Alternative | Health | Stars | Database | Min RAM | ARM64 / Pi | One-click |
 |---|---|---|---|---|---|---|
 | [Chatwoot](https://github.com/chatwoot/chatwoot) | 100 | 41k | PostgreSQL | 4096 MB | No | Yes |
+| [Zammad](https://github.com/zammad/zammad) | 91 | 6.2k | PostgreSQL | 4096 MB | Yes | Yes |
 | [FreeScout](https://github.com/freescout-help-desk/freescout) | 91 | 4.7k | MySQL/MariaDB | about 1024 MB | Yes | Yes |
-| [Zammad](https://github.com/zammad/zammad) | 71 | 6.2k | PostgreSQL | 4096 MB | Yes | Yes |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/zendesk/
 
@@ -230,7 +230,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/mailchi
 | Alternative | Health | Stars | Database | Min RAM | ARM64 / Pi | One-click |
 |---|---|---|---|---|---|---|
 | [Chatwoot](https://github.com/chatwoot/chatwoot) | 100 | 41k | PostgreSQL | 4096 MB | No | Yes |
-| [Chaskiq](https://github.com/chaskiq/chaskiq) | 51 | 3.6k | PostgreSQL | about 2048 MB | No | Yes |
+| [Chaskiq](https://github.com/chaskiq/chaskiq) | 50 | 3.6k | PostgreSQL | about 2048 MB | No | Yes |
 | [Papercups](https://github.com/papercups-io/papercups) | 30 | 6.1k | PostgreSQL | about 1024 MB | No | Yes |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/intercom/
@@ -262,7 +262,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/dropbox
 |---|---|---|---|---|---|---|
 | [Metabase](https://github.com/metabase/metabase) | 99 | 51k | PostgreSQL | 1024 MB | No | Yes |
 | [Redash](https://github.com/getredash/redash) | 98 | 29k | PostgreSQL | 4096 MB | No | Yes |
-| [Apache Superset](https://github.com/apache/superset) | 94 | 76k | PostgreSQL | about 4096 MB | Yes | Yes |
+| [Apache Superset](https://github.com/apache/superset) | 93 | 76k | PostgreSQL | about 4096 MB | Yes | Yes |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/looker/
 
@@ -290,7 +290,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/algolia
 
 | Alternative | Health | Stars | Database | Min RAM | ARM64 / Pi | One-click |
 |---|---|---|---|---|---|---|
-| [YOURLS](https://github.com/YOURLS/YOURLS) | 94 | 12k | MySQL/MariaDB | about 256 MB | Yes | Yes |
+| [YOURLS](https://github.com/YOURLS/YOURLS) | 93 | 12k | MySQL/MariaDB | about 256 MB | Yes | Yes |
 | [Shlink](https://github.com/shlinkio/shlink) | 90 | 5.5k | MySQL/MariaDB | about 512 MB | Yes | Yes |
 | [Kutt](https://github.com/thedevs-network/kutt) | 88 | 11k | SQLite | about 512 MB | Yes | Yes |
 
@@ -340,7 +340,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/salesfo
 
 | Alternative | Health | Stars | Database | Min RAM | ARM64 / Pi | One-click |
 |---|---|---|---|---|---|---|
-| [Infisical](https://github.com/Infisical/infisical) | 97 | 32k | PostgreSQL | 4096 MB | Yes | Yes |
+| [Infisical](https://github.com/Infisical/infisical) | 97 | 33k | PostgreSQL | 4096 MB | Yes | Yes |
 | [OpenBao](https://github.com/openbao/openbao) | 92 | 9.5k | none / embedded | about 256 MB | Yes | Yes |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/doppler/
@@ -379,7 +379,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/google-
 
 | Alternative | Health | Stars | Database | Min RAM | ARM64 / Pi | One-click |
 |---|---|---|---|---|---|---|
-| [Joplin](https://github.com/laurent22/joplin) | 99 | 57k | PostgreSQL | about 512 MB | Yes | Yes |
+| [Joplin](https://github.com/laurent22/joplin) | 99 | 58k | PostgreSQL | about 512 MB | Yes | Yes |
 | [Trilium Notes](https://github.com/TriliumNext/Trilium) | 97 | 39k | SQLite | about 256 MB | Yes | Yes |
 | [Notesnook](https://github.com/streetwriters/notesnook) | 93 | 15k | MongoDB | about 512 MB | Yes | No |
 
@@ -390,7 +390,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/evernot
 | Alternative | Health | Stars | Database | Min RAM | ARM64 / Pi | One-click |
 |---|---|---|---|---|---|---|
 | [Karakeep](https://github.com/karakeep-app/karakeep) | 96 | 31k | SQLite | about 2048 MB | Yes | Yes |
-| [Linkding](https://github.com/sissbruecker/linkding) | 93 | 11k | SQLite | about 256 MB | Yes | Yes |
+| [Linkding](https://github.com/sissbruecker/linkding) | 93 | 12k | SQLite | about 256 MB | Yes | Yes |
 | [Wallabag](https://github.com/wallabag/wallabag) | 93 | 13k | SQLite | about 512 MB | No | Yes |
 
 Full details, sources and badges: https://selfhostscore.com/alternatives/pocket/
@@ -399,7 +399,7 @@ Full details, sources and badges: https://selfhostscore.com/alternatives/pocket/
 
 | Alternative | Health | Stars | Database | Min RAM | ARM64 / Pi | One-click |
 |---|---|---|---|---|---|---|
-| [Pi-hole](https://github.com/pi-hole/pi-hole) | 98 | 62k | none / embedded | 512 MB | Yes | No |
+| [Pi-hole](https://github.com/pi-hole/pi-hole) | 98 | 63k | none / embedded | 512 MB | Yes | No |
 | [AdGuard Home](https://github.com/AdguardTeam/AdGuardHome) | 97 | 39k | none / embedded | about 256 MB | Yes | No |
 | [Technitium DNS](https://github.com/TechnitiumSoftware/DnsServer) | 92 | 11k | none / embedded | about 512 MB | Yes | No |
 
